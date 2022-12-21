@@ -1,1 +1,3 @@
-# .
+# Netcore vs Net Framework
+Podemos decir que NET Core es la versión Mejorada de NET Framework, reescrito desde cero, utilizando las APIs ya estandarizadas e implementando nuevos componentes, ademas de que NETCore es open source mientras que Framework se manejaba por licencias.
+Net Core es multiplataforma y lo podemos aplicar en casi cualquier dispositivo incluyendo linux y MacOs. Al ser modular NetCore nos permite realizar modificaciones a una parte de un proyecto sin tener repercusiones en el resto, incluso a la hora de cambiar versiones ya que se hace individualmente por cada componente.
